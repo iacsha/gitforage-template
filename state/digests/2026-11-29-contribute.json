@@ -1,0 +1,1566 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "mode": "contribute",
+  "generated_at": "2026-11-29T15:43:34.688Z",
+  "items": [
+    {
+      "full_name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "score": 21.3,
+      "stars": 11423,
+      "language": "Rust",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 94 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 4.8,
+          "text": "~26361 stars a month (new, 13d ago, top 5% in cli)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "10+ help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v5.0.2 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-11-16T12:10:36Z",
+      "pushed_at": "2026-11-29T15:29:40Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 94,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "DaKheera47/job-ops",
+      "url": "https://github.com/DaKheera47/job-ops",
+      "score": 21.3,
+      "stars": 4226,
+      "language": "TypeScript",
+      "description": "job-ops: DevOps principles applied to job hunting. A self-hosted pipeline to track, analyze, and assist your application process",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 25 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 4d ago"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 good first issue"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "issue_response",
+          "points": 1,
+          "text": "answered 1 of 3 recent issues"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.14.0 32d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.8,
+          "text": "~360 stars a month (new, 12 months ago, top 85% in docker)"
+        }
+      ],
+      "topics": [
+        "automation",
+        "career",
+        "dashboard",
+        "docker",
+        "job-search",
+        "jobhunt",
+        "jobtracker",
+        "nextjs",
+        "productivity",
+        "self-hosted",
+        "sponsorship"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2025-12-11T23:57:21Z",
+      "pushed_at": "2026-11-25T12:40:34Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 25,
+        "issue_response": {
+          "answered": 1,
+          "total": 3
+        }
+      }
+    },
+    {
+      "full_name": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "score": 21,
+      "stars": 14077,
+      "language": "Python",
+      "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 24 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.3,
+          "text": "answered 3 of 4 recent issues"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.2,
+          "text": "~1261 stars a month (new, 11 months ago, top 57% in self-hosted)"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "9 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v6.0.4 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "backtesting",
+        "crypto",
+        "finance",
+        "fintech",
+        "investment",
+        "llm",
+        "market-data",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "portfolio-management",
+        "python",
+        "quant",
+        "quantitative-finance",
+        "risk-management",
+        "self-hosted",
+        "stock-market",
+        "technical-analysis"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2025-12-28T18:39:26Z",
+      "pushed_at": "2026-11-29T06:41:03Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 24,
+        "issue_response": {
+          "answered": 3,
+          "total": 4
+        }
+      }
+    },
+    {
+      "full_name": "rmyndharis/OpenWA",
+      "url": "https://github.com/rmyndharis/OpenWA",
+      "score": 20.1,
+      "stars": 17533,
+      "language": "TypeScript",
+      "description": "Free, Open Source, Self-Hosted WhatsApp API Gateway",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 15 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.8,
+          "text": "~1753 stars a month (new, 10 months ago, top 44% in self-hosted)"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.3,
+          "text": "answered 3 of 4 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.33.0 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "api",
+        "bot",
+        "gateway",
+        "self-hosted",
+        "whatsapp",
+        "whatsapp-api",
+        "whatsapp-automation",
+        "whatsapp-bot",
+        "whatsapp-gateway",
+        "whatsapp-gateway-api",
+        "whatsapp-web",
+        "whatsapp-web-api"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-02-02T12:14:45Z",
+      "pushed_at": "2026-11-29T12:43:46Z",
+      "lang": "und",
+      "health": {
+        "outside_prs_90d": 15,
+        "issue_response": {
+          "answered": 3,
+          "total": 4
+        }
+      }
+    },
+    {
+      "full_name": "aimod-cc/Agent2API",
+      "url": "https://github.com/aimod-cc/Agent2API",
+      "score": 19.8,
+      "stars": 2878,
+      "language": "Rust",
+      "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 10 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 5 of 5 recent issues"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.8,
+          "text": "~1093 stars a month (new, 3 months ago, top 44% in docker)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v3.6.1 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "accio",
+        "autoclaw",
+        "catpaw",
+        "cline",
+        "docker",
+        "local-proxy",
+        "openai-compatible",
+        "qoder",
+        "trae"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2026-09-11T07:42:14Z",
+      "pushed_at": "2026-11-29T14:23:33Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 10,
+        "issue_response": {
+          "answered": 5,
+          "total": 5
+        }
+      }
+    },
+    {
+      "full_name": "tryatlas/atlas",
+      "url": "https://github.com/tryatlas/atlas",
+      "score": 18.8,
+      "stars": 9115,
+      "language": "TypeScript",
+      "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 9 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.3,
+          "text": "~1381 stars a month (new, 7 months ago, top 54% in self-hosted)"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "3 good first issues, 1 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released alpha-0.5.3 5d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-coding-assistant",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "git",
+        "gitops",
+        "kilo-code",
+        "mcp",
+        "mcp-client",
+        "opencode",
+        "opencode-ai",
+        "opencode-skills",
+        "self-hosted",
+        "skills"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-05-14T16:48:52Z",
+      "pushed_at": "2026-11-27T20:45:03Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 9,
+        "issue_response": {
+          "answered": 0,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "openai/codex-security",
+      "url": "https://github.com/openai/codex-security",
+      "score": 18.7,
+      "stars": 14475,
+      "language": "TypeScript",
+      "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 25 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.2,
+          "text": "~3147 stars a month (new, 5 months ago, top 57% in cli)"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "2 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released npm-v0.11.0 4d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai-security",
+        "application-security",
+        "cli",
+        "code-scanning",
+        "codex",
+        "codex-security",
+        "cybersecurity",
+        "devsecops",
+        "nodejs",
+        "npm",
+        "openai",
+        "sdk",
+        "security",
+        "typescript",
+        "vulnerability-scanning"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-07-13T22:00:13Z",
+      "pushed_at": "2026-11-28T16:22:41Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 25,
+        "issue_response": {
+          "answered": 0,
+          "total": 3
+        }
+      }
+    },
+    {
+      "full_name": "beenuar/AiSOC",
+      "url": "https://github.com/beenuar/AiSOC",
+      "score": 18.5,
+      "stars": 8522,
+      "language": "Python",
+      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 14 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2,
+          "text": "~1212 stars a month (new, 7 months ago, top 60% in self-hosted)"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v23.8.0 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agentic-ai",
+        "ai-security",
+        "alert-triage",
+        "blue-team",
+        "cybersecurity",
+        "detection-engineering",
+        "incident-response",
+        "langgraph",
+        "llm-agents",
+        "mcp",
+        "mitre-attack",
+        "model-context-protocol",
+        "purple-team",
+        "security-operations",
+        "self-hosted",
+        "siem",
+        "soar",
+        "soc",
+        "threat-detection",
+        "threat-intelligence"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-05-02T03:30:19Z",
+      "pushed_at": "2026-11-29T10:33:06Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 14,
+        "issue_response": {
+          "answered": 1,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "lklynet/aurral",
+      "url": "https://github.com/lklynet/aurral",
+      "score": 18.1,
+      "stars": 2574,
+      "language": "TypeScript",
+      "description": "Find new music, get it, and play it, all on your own server.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, self-hosted)"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 17 outside PRs in 90 days"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v3.2.0 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.1,
+          "text": "~244 stars a month (new, 11 months ago, top 99% in docker)"
+        }
+      ],
+      "topics": [
+        "docker",
+        "jellyfin",
+        "lastfm",
+        "lidarr",
+        "music",
+        "music-discovery",
+        "musicbrainz",
+        "navidrome",
+        "plex",
+        "self-hosted",
+        "soulseek",
+        "spotify",
+        "subsonic",
+        "yt-dlp"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2026-01-15T20:27:08Z",
+      "pushed_at": "2026-11-29T13:20:49Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 17,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "can1357/oh-my-pi",
+      "url": "https://github.com/can1357/oh-my-pi",
+      "score": 17.7,
+      "stars": 40131,
+      "language": "TypeScript",
+      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 74 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.7,
+          "text": "~3615 stars a month (new, 11 months ago, top 47% in cli)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v19.3.0 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "ai-coding-agent",
+        "anthropic",
+        "bun",
+        "claude",
+        "cli",
+        "coding-assistant",
+        "llm",
+        "mcp",
+        "multi-provider",
+        "openai",
+        "rust",
+        "terminal",
+        "tui",
+        "typescript"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2025-12-31T14:01:28Z",
+      "pushed_at": "2026-11-29T14:34:28Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 74,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "oblien/openship",
+      "url": "https://github.com/oblien/openship",
+      "score": 17.7,
+      "stars": 15413,
+      "language": "TypeScript",
+      "description": "Self-hosted deployment platform",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 27 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.7,
+          "text": "~1725 stars a month (new, 9 months ago, top 47% in self-hosted)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.0.2 6d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agents",
+        "ai",
+        "deployments",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-03-05T20:16:56Z",
+      "pushed_at": "2026-11-29T12:03:15Z",
+      "lang": "und",
+      "health": {
+        "outside_prs_90d": 27,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "genspark-ai/genoffice",
+      "url": "https://github.com/genspark-ai/genoffice",
+      "score": 17.3,
+      "stars": 13131,
+      "language": "TypeScript",
+      "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 98 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.3,
+          "text": "~3256 stars a month (new, 4 months ago, top 54% in cli)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.13.886 4d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agent",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "docx",
+        "excel",
+        "libreoffice-alternative",
+        "local-first",
+        "markdown-editor",
+        "microsoft-office-alternative",
+        "office-suite",
+        "pdf-editor",
+        "pdf-to-word",
+        "powerpoint",
+        "pptx",
+        "skills",
+        "spreadsheet",
+        "xlsx"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-07-31T09:40:58Z",
+      "pushed_at": "2026-11-27T06:20:02Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 98,
+        "issue_response": {
+          "answered": 0,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "score": 17,
+      "stars": 27340,
+      "language": "Rust",
+      "description": "Computer use CLI for AI agents",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 22 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2,
+          "text": "~2909 stars a month (new, 9 months ago, top 60% in cli)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.3.1 15d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "accessibility",
+        "accessibility-api",
+        "ai-agents",
+        "automation",
+        "cli",
+        "computer-use",
+        "computer-use-agent",
+        "computer-use-agents",
+        "desktop-automation",
+        "macos",
+        "mcp",
+        "rust"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-02-19T18:00:49Z",
+      "pushed_at": "2026-11-28T00:52:09Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 22,
+        "issue_response": {
+          "answered": 0,
+          "total": 4
+        }
+      }
+    },
+    {
+      "full_name": "EKKOLearnAI/ekko-studio",
+      "url": "https://github.com/EKKOLearnAI/ekko-studio",
+      "score": 17,
+      "stars": 11841,
+      "language": "TypeScript",
+      "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 10 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.4,
+          "text": "~1531 stars a month (new, 8 months ago, top 52% in self-hosted)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.8.32 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "issue_response",
+          "points": 0.6,
+          "text": "answered 2 of 10 recent issues"
+        }
+      ],
+      "topics": [
+        "agent",
+        "ai-agent",
+        "chat-ui",
+        "coding-agents",
+        "dashboard",
+        "ekko-studio",
+        "hermes",
+        "hermes-agent",
+        "hermes-studio",
+        "hermes-web-ui",
+        "llm",
+        "multi-agent",
+        "multi-model",
+        "multi-platform",
+        "self-hosted",
+        "typescript",
+        "vue3",
+        "web-ui",
+        "workflow-automation"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-04-11T07:38:18Z",
+      "pushed_at": "2026-11-28T08:13:00Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 10,
+        "issue_response": {
+          "answered": 2,
+          "total": 10
+        }
+      }
+    },
+    {
+      "full_name": "HarnessMD/munder-difflin",
+      "url": "https://github.com/HarnessMD/munder-difflin",
+      "score": 14.1,
+      "stars": 10172,
+      "language": "JavaScript",
+      "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.6,
+          "text": "~1677 stars a month (new, 6 months ago, top 49% in self-hosted)"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "4 good first issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.5.5 58d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agent-harness",
+        "agent-orchestration",
+        "agent-team",
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "ai-tools",
+        "autonomous-agents",
+        "claude-code",
+        "claude-cowork",
+        "codex",
+        "desktop-app",
+        "gemini-cli",
+        "grok",
+        "grok-bot-alternative",
+        "local-first",
+        "multi-agent",
+        "opencode",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-05-31T15:25:05Z",
+      "pushed_at": "2026-11-29T06:00:30Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 4
+        }
+      }
+    },
+    {
+      "full_name": "manaflow-ai/cmux",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "score": 8.9,
+      "stars": 29007,
+      "language": "Swift",
+      "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.9,
+          "text": "~2853 stars a month (new, 10 months ago, top 63% in cli)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "amp",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini",
+        "ghostty",
+        "macos",
+        "multiplexer",
+        "multitasking",
+        "opencode",
+        "organization",
+        "parallel-agents",
+        "programmability",
+        "terminal",
+        "terminal-multiplexer",
+        "tmux",
+        "workspace-manager"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-01-28T10:03:24Z",
+      "pushed_at": "2026-11-29T15:42:24Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "score": 8.8,
+      "stars": 31381,
+      "language": "JavaScript",
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 2.8,
+          "text": "~3635 stars a month (new, 9 months ago, top 44% in cli)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 21d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "browser-automation",
+        "browser-use",
+        "cli",
+        "playwright"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-03-14T22:10:23Z",
+      "pushed_at": "2026-11-07T17:39:55Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Finsys/dockhand",
+      "url": "https://github.com/Finsys/dockhand",
+      "score": 8.8,
+      "stars": 7286,
+      "language": "TypeScript",
+      "description": "Dockhand - Docker management you will like.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.8,
+          "text": "~652 stars a month (new, 11 months ago, top 64% in docker)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "docker",
+        "docker-compose",
+        "docker-management",
+        "docker-management-tool",
+        "dockerfile",
+        "dockerfiles"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2025-12-28T20:12:44Z",
+      "pushed_at": "2026-11-29T05:01:59Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "jarrodwatts/claude-hud",
+      "url": "https://github.com/jarrodwatts/claude-hud",
+      "score": 8.7,
+      "stars": 29328,
+      "language": "JavaScript",
+      "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.7,
+          "text": "~2658 stars a month (new, 11 months ago, top 67% in cli)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cli",
+        "plugin",
+        "statusline",
+        "typescript"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-01-02T01:35:07Z",
+      "pushed_at": "2026-11-29T12:28:33Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "ministackorg/ministack",
+      "url": "https://github.com/ministackorg/ministack",
+      "score": 8.6,
+      "stars": 5186,
+      "language": "Python",
+      "description": "Ministack: Free, open-source local AWS emulator - 60+ services, Terraform compatible, real databases. Free forever. MIT licensed.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.6,
+          "text": "~625 stars a month (new, 8 months ago, top 68% in docker)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "aws",
+        "aws-emulator",
+        "aws-local",
+        "aws-sdk",
+        "devtools",
+        "docker",
+        "dynamodb",
+        "ec2",
+        "emulator",
+        "lambda",
+        "localstack",
+        "localstack-alternative",
+        "ministack",
+        "mock-aws",
+        "open-source",
+        "python",
+        "s3",
+        "sqs",
+        "terraform"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2026-03-24T22:27:58Z",
+      "pushed_at": "2026-11-28T13:39:05Z",
+      "lang": "und",
+      "health": null
+    }
+  ]
+}

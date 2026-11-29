@@ -1,0 +1,1384 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "mode": "discover",
+  "generated_at": "2026-11-29T15:42:46.632Z",
+  "items": [
+    {
+      "full_name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 24.3,
+      "stars": 212456,
+      "language": "TypeScript",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (cli, self-hosted)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.8,
+          "text": "212456 stars, top 3% in self-hosted"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+672 stars in 7d (~2863 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released stable 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations",
+        "ipaas",
+        "low-code",
+        "low-code-platform",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "n8n",
+        "no-code",
+        "self-hosted",
+        "typescript",
+        "workflow",
+        "workflow-automation"
+      ],
+      "via_topics": [
+        "self-hosted",
+        "cli"
+      ],
+      "created_at": "2019-06-22T09:24:21Z",
+      "pushed_at": "2026-11-29T14:46:24Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Stirling-Tools/Stirling-PDF",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "score": 24.3,
+      "stars": 97697,
+      "language": "TypeScript",
+      "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, self-hosted)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.8,
+          "text": "97697 stars, top 4% in docker"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+486 stars in 7d (~2071 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v3.5.0 7d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "docker",
+        "hacktoberfest",
+        "java",
+        "pdf",
+        "pdf-converter",
+        "pdf-editor",
+        "pdf-manipulation",
+        "pdf-merger",
+        "pdf-ocr",
+        "pdf-tools",
+        "pdf-web-apps",
+        "pdfmerger",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "self-hosted",
+        "docker"
+      ],
+      "created_at": "2023-01-27T18:22:42Z",
+      "pushed_at": "2026-11-29T13:33:06Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "score": 23.9,
+      "stars": 95026,
+      "language": "JavaScript",
+      "description": "A fancy self-hosted monitoring tool",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, self-hosted)"
+        },
+        {
+          "rule": "stars",
+          "points": 5.4,
+          "text": "95026 stars, top 11% in docker"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+265 stars in 7d (~1129 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 3.0.0-beta.3 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "docker",
+        "monitor",
+        "monitoring",
+        "responsive",
+        "self-hosted",
+        "selfhosted",
+        "single-page-app",
+        "socket-io",
+        "uptime",
+        "uptime-monitoring",
+        "webapp",
+        "websocket"
+      ],
+      "via_topics": [
+        "self-hosted",
+        "docker"
+      ],
+      "created_at": "2021-07-03T01:02:42Z",
+      "pushed_at": "2026-11-29T10:48:06Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "coollabsio/coolify",
+      "url": "https://github.com/coollabsio/coolify",
+      "score": 23,
+      "stars": 67256,
+      "language": "PHP",
+      "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+900 stars in 7d (~3835 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.5,
+          "text": "67256 stars, top 25% in docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v4.8.0-rc.1 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "coolify",
+        "databases",
+        "deployment",
+        "docker",
+        "docker-compose",
+        "inertiajs",
+        "laravel",
+        "mariadb",
+        "mysql",
+        "nextjs",
+        "nodejs",
+        "php",
+        "postgres",
+        "redis",
+        "self-hosted",
+        "self-hosting",
+        "server",
+        "static-site",
+        "svelte",
+        "svelte5"
+      ],
+      "via_topics": [
+        "self-hosted",
+        "docker"
+      ],
+      "created_at": "2021-01-25T20:54:01Z",
+      "pushed_at": "2026-11-29T15:09:01Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "score": 21,
+      "stars": 211573,
+      "language": "Python",
+      "description": "A feature-rich command-line audio/video downloader",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.5,
+          "text": "211573 stars, top 9% in cli"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+1713 stars in 7d (~7298 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 4d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 2026.11.23 5d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Unlicense licensed"
+        }
+      ],
+      "topics": [
+        "cli",
+        "downloader",
+        "python",
+        "sponsorblock",
+        "youtube-dl",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2020-10-26T04:22:55Z",
+      "pushed_at": "2026-11-24T18:07:09Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "score": 21,
+      "stars": 159797,
+      "language": "Svelte",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.5,
+          "text": "159797 stars, top 8% in self-hosted"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+540 stars in 7d (~2301 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.13.5 4d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms",
+        "mcp",
+        "ollama",
+        "ollama-webui",
+        "open-webui",
+        "openai",
+        "openapi",
+        "rag",
+        "self-hosted",
+        "ui",
+        "webui"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2023-10-06T22:08:27Z",
+      "pushed_at": "2026-11-27T16:00:01Z",
+      "lang": "und",
+      "health": null
+    },
+    {
+      "full_name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "score": 20.7,
+      "stars": 120440,
+      "language": "TypeScript",
+      "description": "High performance self-hosted photo and video management solution.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.2,
+          "text": "120440 stars, top 14% in self-hosted"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+589 stars in 7d (~2510 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v3.4.2 10d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "backup-tool",
+        "flutter",
+        "google-photos",
+        "google-photos-alternative",
+        "javascript",
+        "mobile-app",
+        "nestjs",
+        "nodejs",
+        "photo-gallery",
+        "photos",
+        "photos-management",
+        "self-hosted",
+        "svelte",
+        "sveltekit",
+        "typescript",
+        "videos"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2022-02-03T15:56:27Z",
+      "pushed_at": "2026-11-29T15:16:39Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "sherlock-project/sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "score": 20.7,
+      "stars": 119144,
+      "language": "Python",
+      "description": "Hunt down social media accounts by username across social networks",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "stars",
+          "points": 5.2,
+          "text": "119144 stars, top 14% in cli"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+3428 stars in 7d (~14605 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.16.2 3 months ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "cli",
+        "cti",
+        "cybersecurity",
+        "forensics",
+        "hacktoberfest",
+        "information-gathering",
+        "infosec",
+        "linux",
+        "osint",
+        "pentesting",
+        "python",
+        "python3",
+        "reconnaissance",
+        "redteam",
+        "sherlock",
+        "tools"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2018-12-24T14:30:48Z",
+      "pushed_at": "2026-11-29T05:13:32Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "score": 20.3,
+      "stars": 109364,
+      "language": "TypeScript",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+370 stars in 7d (~1576 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.8,
+          "text": "109364 stars, top 20% in cli"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.72.0-preview.0 5d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agents",
+        "cli",
+        "gemini",
+        "gemini-api",
+        "mcp-client",
+        "mcp-server"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2025-04-17T17:04:31Z",
+      "pushed_at": "2026-11-29T01:16:33Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "score": 20,
+      "stars": 94547,
+      "language": "TypeScript",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+508 stars in 7d (~2164 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.5,
+          "text": "94547 stars, top 25% in cli"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v1.46.0 4d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "artificial-intelligence",
+        "chatgpt",
+        "claude-ai",
+        "cli",
+        "developer-tools",
+        "gpt",
+        "llm",
+        "openai"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2024-03-13T03:33:31Z",
+      "pushed_at": "2026-11-29T14:37:56Z",
+      "lang": "und",
+      "health": null
+    },
+    {
+      "full_name": "dani-garcia/vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "score": 19.9,
+      "stars": 71807,
+      "language": "Rust",
+      "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+648 stars in 7d (~2761 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.9,
+          "text": "71807 stars, top 18% in docker"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 3d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 1.37.5 27d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "bitwarden",
+        "bitwarden-rs",
+        "docker",
+        "rocket",
+        "rust",
+        "vaultwarden"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2018-02-17T22:40:20Z",
+      "pushed_at": "2026-11-25T16:02:05Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "Dokploy/dokploy",
+      "url": "https://github.com/Dokploy/dokploy",
+      "score": 19.9,
+      "stars": 38779,
+      "language": "TypeScript",
+      "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+134 stars in 7d (~571 a month)"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.31.4 12d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "stars",
+          "points": 1.4,
+          "text": "38779 stars, top 77% in self-hosted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "agents",
+        "ai",
+        "backend",
+        "backups",
+        "databases",
+        "deployment",
+        "deployments",
+        "devops",
+        "docker",
+        "frontend",
+        "mariadb",
+        "mongodb",
+        "mysql",
+        "nextjs",
+        "postgresql",
+        "self-hosted",
+        "vps"
+      ],
+      "via_topics": [
+        "self-hosted",
+        "docker"
+      ],
+      "created_at": "2024-04-19T07:49:30Z",
+      "pushed_at": "2026-11-27T12:15:51Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "score": 19.8,
+      "stars": 80485,
+      "language": "Python",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+520 stars in 7d (~2216 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.3,
+          "text": "80485 stars, top 29% in self-hosted"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.1.925-beta 4d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2023-11-29T16:50:09Z",
+      "pushed_at": "2026-11-29T15:40:54Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "junegunn/fzf",
+      "url": "https://github.com/junegunn/fzf",
+      "score": 19.7,
+      "stars": 84641,
+      "language": "Go",
+      "description": ":cherry_blossom: A command-line fuzzy finder",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+307 stars in 7d (~1308 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.2,
+          "text": "84641 stars, top 31% in cli"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.75.0 22d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "bash",
+        "cli",
+        "fish",
+        "fzf",
+        "go",
+        "neovim",
+        "tmux",
+        "unix",
+        "vim",
+        "zsh"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2013-10-23T16:04:23Z",
+      "pushed_at": "2026-11-24T12:49:22Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "traefik/traefik",
+      "url": "https://github.com/traefik/traefik",
+      "score": 19.6,
+      "stars": 65814,
+      "language": "Go",
+      "description": "The Cloud Native Application Proxy",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+157 stars in 7d (~669 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 4.1,
+          "text": "65814 stars, top 33% in docker"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v3.8.0 6d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "consul",
+        "docker",
+        "gateway",
+        "gatewayapi",
+        "go",
+        "golang",
+        "ingress-nginx",
+        "kubernetes",
+        "letsencrypt",
+        "load-balancer",
+        "microservice",
+        "opentelemetry",
+        "reverse-proxy",
+        "traefik"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2015-09-13T19:04:02Z",
+      "pushed_at": "2026-11-27T14:50:07Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "BurntSushi/ripgrep",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "score": 15.8,
+      "stars": 70529,
+      "language": "Rust",
+      "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+392 stars in 7d (~1670 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.8,
+          "text": "70529 stars, top 37% in cli"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Unlicense licensed"
+        }
+      ],
+      "topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "gitignore",
+        "grep",
+        "recursively-search",
+        "regex",
+        "ripgrep",
+        "rust",
+        "search"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2016-03-11T02:02:33Z",
+      "pushed_at": "2026-11-24T14:57:01Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "sansan0/TrendRadar",
+      "url": "https://github.com/sansan0/TrendRadar",
+      "score": 15.6,
+      "stars": 63952,
+      "language": "TypeScript",
+      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+157 stars in 7d (~669 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.6,
+          "text": "63952 stars, top 40% in docker"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai",
+        "bark",
+        "data-analysis",
+        "dingding",
+        "docker",
+        "email",
+        "feishu",
+        "hot-news",
+        "llm",
+        "mail",
+        "mcp",
+        "mcp-server",
+        "mcp-servers",
+        "news",
+        "ntfy",
+        "python",
+        "rss",
+        "trending-topics",
+        "web-search",
+        "wechat"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2025-04-28T11:42:16Z",
+      "pushed_at": "2026-11-29T13:23:53Z",
+      "lang": "zh",
+      "health": null
+    },
+    {
+      "full_name": "go-gitea/gitea",
+      "url": "https://github.com/go-gitea/gitea",
+      "score": 15.6,
+      "stars": 59356,
+      "language": "Go",
+      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+145 stars in 7d (~618 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.6,
+          "text": "59356 stars, top 40% in self-hosted"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "bitbucket",
+        "cicd",
+        "devops",
+        "docker-registry-v2",
+        "git",
+        "git-gui",
+        "git-lfs",
+        "git-server",
+        "gitea",
+        "github",
+        "github-actions",
+        "gitlab",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "maven-server",
+        "npm-registry",
+        "self-hosted",
+        "typescript",
+        "vue"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2016-11-01T02:13:26Z",
+      "pushed_at": "2026-11-29T11:10:57Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "tw93/Pake",
+      "url": "https://github.com/tw93/Pake",
+      "score": 15.5,
+      "stars": 64117,
+      "language": "Rust",
+      "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+188 stars in 7d (~801 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.5,
+          "text": "64117 stars, top 42% in cli"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "chatgpt",
+        "claude",
+        "cli",
+        "desktop",
+        "desktop-app",
+        "electron-alternative",
+        "gemini",
+        "linux",
+        "macos",
+        "nativefier",
+        "no-electron",
+        "rust",
+        "tauri",
+        "web-to-desktop",
+        "website-to-app",
+        "webview",
+        "windows",
+        "youtube"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2022-10-14T09:32:57Z",
+      "pushed_at": "2026-11-28T16:15:33Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "QuantumNous/new-api",
+      "url": "https://github.com/QuantumNous/new-api",
+      "score": 15.3,
+      "stars": 52709,
+      "language": "Go",
+      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+370 stars in 7d (~1576 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.3,
+          "text": "52709 stars, top 45% in self-hosted"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "ai-gateway",
+        "api-management",
+        "claude",
+        "deepseek",
+        "gemini",
+        "llm-gateway",
+        "model-routing",
+        "newapi",
+        "openai",
+        "rerank",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2023-11-10T19:33:36Z",
+      "pushed_at": "2026-11-27T17:33:10Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}
