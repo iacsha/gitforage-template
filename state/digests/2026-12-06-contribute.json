@@ -1,0 +1,1531 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "mode": "contribute",
+  "generated_at": "2026-12-06T15:49:34.500Z",
+  "items": [
+    {
+      "full_name": "giancarloerra/SocratiCode",
+      "url": "https://github.com/giancarloerra/SocratiCode",
+      "score": 18.8,
+      "stars": 3392,
+      "language": "TypeScript",
+      "description": "Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot dependency graphs, symbol-level impact analysis & call-flow, interactive HTML viewer, cross-project & branch-aware search, DB/API/infra knowledge. 61% less tokens, 84% fewer calls, 37x faster. Cloud in beta.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 25 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 3,
+          "text": "answered 12 of 12 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.16.2 30d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.8,
+          "text": "~361 stars a month (new, 9 months ago, top 85% in docker)"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-assistant",
+        "ast",
+        "claude",
+        "claude-code",
+        "code-graph",
+        "codebase-intelligence",
+        "context-engine",
+        "docker",
+        "embeddings",
+        "gemini",
+        "gemini-cli-extension",
+        "mcp",
+        "openai",
+        "qdrant",
+        "semantic",
+        "semantic-search",
+        "vector-database",
+        "vector-embeddings",
+        "vector-search"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2026-02-26T16:12:26Z",
+      "pushed_at": "2026-12-06T15:41:21Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 25,
+        "issue_response": {
+          "answered": 12,
+          "total": 12
+        }
+      }
+    },
+    {
+      "full_name": "getagentseal/codeburn",
+      "url": "https://github.com/getagentseal/codeburn",
+      "score": 18.6,
+      "stars": 12018,
+      "language": "TypeScript",
+      "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 7 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 help wanted"
+        },
+        {
+          "rule": "issue_response",
+          "points": 1.5,
+          "text": "answered 5 of 10 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.9.28 28d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.6,
+          "text": "~1528 stars a month (new, 8 months ago, top 89% in cli)"
+        }
+      ],
+      "topics": [
+        "ai-coding",
+        "claude-code",
+        "cli",
+        "codex",
+        "cost-tracking",
+        "cursor-ide",
+        "developer-tools",
+        "menubar",
+        "observability",
+        "terminal-ui",
+        "token-usage",
+        "web-dashboard"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-04-13T22:11:53Z",
+      "pushed_at": "2026-12-05T02:04:58Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 7,
+        "issue_response": {
+          "answered": 5,
+          "total": 10
+        }
+      }
+    },
+    {
+      "full_name": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "score": 18.4,
+      "stars": 6961,
+      "language": "TypeScript",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 85 outside PRs in 90 days"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 3.4,
+          "text": "~2900 stars a month (new, 2 months ago, top 33% in self-hosted)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released nod-v0.10.9 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agents",
+        "ai-agent",
+        "ai-assistant",
+        "anthropic",
+        "automation",
+        "browser-automation",
+        "computer-use",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "n8n",
+        "openai",
+        "personal-agent",
+        "personal-assistant",
+        "privacy",
+        "self-hosted",
+        "telegram-bot",
+        "typescript",
+        "whatsapp-bot"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-09-25T13:46:42Z",
+      "pushed_at": "2026-12-06T15:02:05Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 85,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "score": 17.7,
+      "stars": 18263,
+      "language": "Python",
+      "description": "The open-source agent for CI/CD reliability.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 13 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2,
+          "text": "answered 2 of 3 recent issues"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.1.2026.12.6 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.7,
+          "text": "~1676 stars a month (new, 11 months ago, top 86% in cli)"
+        }
+      ],
+      "topics": [
+        "alerting",
+        "ci-cd",
+        "cli",
+        "datadog",
+        "devops",
+        "gitlab-ci",
+        "grafana",
+        "incident-management",
+        "llm",
+        "observability",
+        "ollama",
+        "remediation",
+        "root-cause-analysis",
+        "site-reliability-engineering",
+        "slack"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-01-13T00:04:47Z",
+      "pushed_at": "2026-12-06T00:59:41Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 13,
+        "issue_response": {
+          "answered": 2,
+          "total": 3
+        }
+      }
+    },
+    {
+      "full_name": "open-multi-agent/open-multi-agent",
+      "url": "https://github.com/open-multi-agent/open-multi-agent",
+      "score": 17.5,
+      "stars": 7094,
+      "language": "TypeScript",
+      "description": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 54 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 good first issue"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1,
+          "text": "~855 stars a month (new, 8 months ago, top 81% in self-hosted)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.27.0 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agent-framework",
+        "agent-orchestration",
+        "agentic-ai",
+        "ai-agents",
+        "ai-governance",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "deepseek",
+        "gemini",
+        "llm",
+        "local-llm",
+        "mcp",
+        "multi-agent",
+        "observability",
+        "ollama",
+        "openai",
+        "self-hosted",
+        "typescript"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-03-31T19:07:34Z",
+      "pushed_at": "2026-12-06T15:30:03Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 54,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "score": 17.4,
+      "stars": 22342,
+      "language": "Rust",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 94 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "1 good first issue, 2 help wanted"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.4.0 4d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.9,
+          "text": "~2001 stars a month (new, 11 months ago, top 83% in cli)"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-coding-agent",
+        "claude",
+        "cli",
+        "coding-agent",
+        "llm",
+        "mcp",
+        "openai",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-01-05T09:43:36Z",
+      "pushed_at": "2026-12-06T05:34:54Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 94,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "XiaomiMiMo/MiMo-Code",
+      "url": "https://github.com/XiaomiMiMo/MiMo-Code",
+      "score": 17.4,
+      "stars": 13808,
+      "language": "TypeScript",
+      "description": "MiMo Code: Where Models and Agents Co-Evolve",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 6 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.5,
+          "text": "~2314 stars a month (new, 6 months ago, top 70% in cli)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.1.18 9d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "issue_response",
+          "points": 0.9,
+          "text": "answered 2 of 7 recent issues"
+        }
+      ],
+      "topics": [
+        "ai",
+        "ai-agents",
+        "cli",
+        "mimo",
+        "mimo-code"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-06-10T11:52:41Z",
+      "pushed_at": "2026-12-06T15:13:36Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 6,
+        "issue_response": {
+          "answered": 2,
+          "total": 7
+        }
+      }
+    },
+    {
+      "full_name": "lightningpixel/modly",
+      "url": "https://github.com/lightningpixel/modly",
+      "score": 16.9,
+      "stars": 8920,
+      "language": "TypeScript",
+      "description": "Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 13 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 1d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.4,
+          "text": "~1017 stars a month (new, 9 months ago, top 73% in self-hosted)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.5.1 1d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "issue_response",
+          "points": 0.5,
+          "text": "answered 2 of 11 recent issues"
+        }
+      ],
+      "topics": [
+        "3d",
+        "ai-local",
+        "ai-tools",
+        "desktop-app",
+        "modly",
+        "open-source",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-03-17T18:02:35Z",
+      "pushed_at": "2026-12-05T10:33:44Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 13,
+        "issue_response": {
+          "answered": 2,
+          "total": 11
+        }
+      }
+    },
+    {
+      "full_name": "mutonby/openshorts",
+      "url": "https://github.com/mutonby/openshorts",
+      "score": 16.5,
+      "stars": 10308,
+      "language": "Python",
+      "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 7 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2.4,
+          "text": "answered 4 of 5 recent issues"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.1,
+          "text": "~879 stars a month (new, 12 months ago, top 78% in self-hosted)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "ai-clip-generator",
+        "ai-clipping",
+        "ai-video-editor",
+        "auto-reframe",
+        "clip-generator",
+        "mcp-server",
+        "open-source",
+        "opus-clip-alternative",
+        "podcast-clips",
+        "reels",
+        "self-hosted",
+        "shorts",
+        "tiktok",
+        "ugc-platform",
+        "video-clipping",
+        "video-editing",
+        "video-generation",
+        "video-to-shorts",
+        "youtube-shorts"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2025-12-19T12:45:10Z",
+      "pushed_at": "2026-12-06T14:45:25Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 7,
+        "issue_response": {
+          "answered": 4,
+          "total": 5
+        }
+      }
+    },
+    {
+      "full_name": "arcboxlabs/arcbox",
+      "url": "https://github.com/arcboxlabs/arcbox",
+      "score": 16.3,
+      "stars": 4252,
+      "language": "Rust",
+      "description": "Run AI agents on real and isolated machines — own kernel, filesystem, and network — with <100ms boot. Local first, OCI compatible, pure Rust.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 24 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 6d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.3,
+          "text": "~380 stars a month (new, 11 months ago, top 75% in docker)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.11.3 32d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "computer-use",
+        "containers",
+        "docker",
+        "firecracker",
+        "microvm",
+        "rust",
+        "sandbox",
+        "virtual-machine",
+        "virtualization"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2026-01-04T14:46:50Z",
+      "pushed_at": "2026-11-30T09:14:38Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 24,
+        "issue_response": {
+          "answered": 1,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "superdesigndev/treg",
+      "url": "https://github.com/superdesigndev/treg",
+      "score": 16.2,
+      "stars": 10423,
+      "language": "Python",
+      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 89 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.2,
+          "text": "~2171 stars a month (new, 5 months ago, top 76% in cli)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.0.0-beta.5 13d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "agents",
+        "api-keys",
+        "cli",
+        "credentials",
+        "developer-tools",
+        "dsh-plugin",
+        "mcp",
+        "proxy",
+        "python",
+        "registry",
+        "secrets"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-07-15T13:38:07Z",
+      "pushed_at": "2026-12-06T13:44:21Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 89,
+        "issue_response": {
+          "answered": 0,
+          "total": 0
+        }
+      }
+    },
+    {
+      "full_name": "aden-hive/hive",
+      "url": "https://github.com/aden-hive/hive",
+      "score": 15.7,
+      "stars": 11207,
+      "language": "Python",
+      "description": "Multi-Agent Harness for Production AI",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "issue_response",
+          "points": 2,
+          "text": "answered 8 of 12 recent issues"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.5,
+          "text": "~1025 stars a month (new, 11 months ago, top 70% in self-hosted)"
+        },
+        {
+          "rule": "good_first_issue",
+          "points": 1.5,
+          "text": "10+ good first issues, 10+ help wanted"
+        },
+        {
+          "rule": "outside_prs",
+          "points": 1,
+          "text": "merged 1 outside PR in 90 days"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v1.0.16 6d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 0.7,
+          "text": "docs: README, description"
+        }
+      ],
+      "topics": [
+        "agent",
+        "agent-framework",
+        "agent-skills",
+        "anthropic",
+        "automation",
+        "autonomous-agents",
+        "claude",
+        "harness",
+        "harness-engineering",
+        "human-in-the-loop",
+        "openai",
+        "python",
+        "self-hosted",
+        "self-improving"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-01-12T00:04:22Z",
+      "pushed_at": "2026-12-04T01:20:09Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 1,
+        "issue_response": {
+          "answered": 8,
+          "total": 12
+        }
+      }
+    },
+    {
+      "full_name": "trailhq/Trail-Code",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "score": 15.4,
+      "stars": 11664,
+      "language": "TypeScript",
+      "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 15 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.4,
+          "text": "~2243 stars a month (new, 5 months ago, top 73% in cli)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "issue_response",
+          "points": 1,
+          "text": "answered 3 of 9 recent issues"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude-code",
+        "cli",
+        "code-graph",
+        "codex",
+        "context-engineering",
+        "cursor",
+        "developer-tools",
+        "gemini",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "openai",
+        "tree-sitter"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-07-03T13:44:21Z",
+      "pushed_at": "2026-12-06T06:04:01Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 15,
+        "issue_response": {
+          "answered": 3,
+          "total": 9
+        }
+      }
+    },
+    {
+      "full_name": "Nasiko-Labs/nasiko",
+      "url": "https://github.com/Nasiko-Labs/nasiko",
+      "score": 14.9,
+      "stars": 11903,
+      "language": "Rust",
+      "description": "The Open Runtime for AI Agents",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "outside_prs",
+          "points": 5,
+          "text": "merged 6 outside PRs in 90 days"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "release",
+          "points": 0.5,
+          "text": "released v1.0.0 10 months ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.4,
+          "text": "~1202 stars a month (new, 10 months ago, top 92% in cli)"
+        }
+      ],
+      "topics": [
+        "agent-security",
+        "ai",
+        "ai-agents",
+        "cli",
+        "hacktoberfest",
+        "llms",
+        "mcp-gateway",
+        "multi-agent",
+        "rust",
+        "tokenomics",
+        "tokenops"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-02-12T10:45:29Z",
+      "pushed_at": "2026-12-04T14:58:44Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 6,
+        "issue_response": {
+          "answered": 0,
+          "total": 4
+        }
+      }
+    },
+    {
+      "full_name": "different-ai/openwork",
+      "url": "https://github.com/different-ai/openwork",
+      "score": 13.1,
+      "stars": 24697,
+      "language": "TypeScript",
+      "description": "The open-source alternative to Claude Cowork (powered by opencode)",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 3.1,
+          "text": "~2273 stars a month (new, 11 months ago, top 39% in self-hosted)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "contributing",
+          "points": 1,
+          "text": "has a CONTRIBUTING guide"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v0.18.76 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "claude-cowork",
+        "claude-cowork-alternative",
+        "claude-desktop",
+        "desktop-app",
+        "local-llm",
+        "mcp",
+        "mcp-apps",
+        "mcp-client",
+        "ollama",
+        "open-source",
+        "opencode",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-01-14T01:39:31Z",
+      "pushed_at": "2026-12-06T09:38:51Z",
+      "lang": "en",
+      "health": {
+        "outside_prs_90d": 0,
+        "issue_response": {
+          "answered": 0,
+          "total": 1
+        }
+      }
+    },
+    {
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "score": 7.4,
+      "stars": 3452,
+      "language": "Kotlin",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "GPL-3.0 licensed"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.4,
+          "text": "~356 stars a month (new, 10 months ago, top 92% in docker)"
+        }
+      ],
+      "topics": [
+        "android",
+        "containerization",
+        "docker",
+        "droidspaces",
+        "kernelsu",
+        "lxc",
+        "namespaces",
+        "rooting"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2026-02-18T13:42:14Z",
+      "pushed_at": "2026-12-06T11:11:06Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "MakazhanAlpamys/Soup",
+      "url": "https://github.com/MakazhanAlpamys/Soup",
+      "score": 7.2,
+      "stars": 11070,
+      "language": "Python",
+      "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.2,
+          "text": "~1149 stars a month (new, 10 months ago, top 96% in cli)"
+        }
+      ],
+      "topics": [
+        "cli",
+        "consumer-gpu",
+        "dpo",
+        "fine-tuning",
+        "gguf",
+        "huggingface",
+        "llm",
+        "llmops",
+        "local-ai",
+        "local-llm",
+        "lora",
+        "low-vram",
+        "machine-learning",
+        "ollama",
+        "peft",
+        "python",
+        "pytorch",
+        "qlora",
+        "sft",
+        "transformers"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-02-20T11:05:01Z",
+      "pushed_at": "2026-12-05T19:00:18Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "pixel-agents-hq/pixel-agents",
+      "url": "https://github.com/pixel-agents-hq/pixel-agents",
+      "score": 7.1,
+      "stars": 10582,
+      "language": "TypeScript",
+      "description": "A playful way to manage your AI workforce",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 7d ago"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.1,
+          "text": "~1058 stars a month (new, 10 months ago, top 99% in cli)"
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "developer-tools",
+        "pixel-art",
+        "vscode-extension"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-02-08T19:14:11Z",
+      "pushed_at": "2026-11-29T00:01:16Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "songloft-org/songloft",
+      "url": "https://github.com/songloft-org/songloft",
+      "score": 7.1,
+      "stars": 2804,
+      "language": "Go",
+      "description": "🎵 插件化、无广告的免费音乐服务器",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 0.1,
+          "text": "~278 stars a month (new, 10 months ago, top 99% in docker)"
+        }
+      ],
+      "topics": [
+        "docker",
+        "docker-compose",
+        "home-server",
+        "miot",
+        "music",
+        "music-player",
+        "music-server",
+        "nas",
+        "navidrome",
+        "songloft",
+        "subsonic",
+        "webdav",
+        "xiaomusic"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2026-02-06T07:20:42Z",
+      "pushed_at": "2026-12-06T09:23:37Z",
+      "lang": "zh",
+      "health": null
+    },
+    {
+      "full_name": "motiful/cc-gateway",
+      "url": "https://github.com/motiful/cc-gateway",
+      "score": 5.1,
+      "stars": 3097,
+      "language": "TypeScript",
+      "description": "AI API identity gateway — reverse proxy that normalizes device fingerprints and telemetry for privacy-preserving API proxying",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.1,
+          "text": "~373 stars a month (new, 8 months ago, top 78% in docker)"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "anthropic",
+        "api-gateway",
+        "claude-code",
+        "docker",
+        "fingerprint",
+        "privacy",
+        "reverse-proxy",
+        "telemetry",
+        "typescript"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2026-03-31T22:07:01Z",
+      "pushed_at": "2026-04-02T10:50:07Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}
