@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "mode": "discover",
+  "generated_at": "2026-12-07T17:31:35.925Z",
+  "items": [
+    {
+      "full_name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "score": 9.9,
+      "stars": 492298,
+      "language": "TypeScript",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 7.4,
+          "text": "~62316 stars a month (new, 8 months ago, top 2% in cli)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released rea-agents-7.0.0 7d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "star_farm",
+          "points": -8,
+          "text": "stars look inflated: 492k stars in 8 months"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java",
+        "javascript",
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "security",
+        "touhou",
+        "typescript"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-04-14T00:51:32Z",
+      "pushed_at": "2026-12-07T17:31:04Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}
