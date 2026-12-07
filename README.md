@@ -6,7 +6,7 @@ This repo runs [gitforage](https://github.com/iacsha/gitforage). Once a week it 
 
 1. **Check the pin.** Each workflow in `.github/workflows/` names the gitforage commit it runs in `GITFORAGE_SHA`, already set to a release. The workflows refuse to run if it is all zeros. To upgrade later, change it in all three files on purpose.
 2. **Describe your interests.** Edit `interests.yml`: a few GitHub topics, some projects you follow (`seeds`), and ideally your GitHub username in `stars_from`. Every key is commented.
-3. **Turn on Pages.** Settings, Pages, and under "Build and deployment" set Source to **GitHub Actions**.
+3. **Turn on Pages.** Settings, Pages, and under "Build and deployment" set Source to **GitHub Actions**. Until you do, the weekly run still updates `state/` and builds the portal, but the deploy job skips with a notice (and a job summary) instead of failing. Once Pages is on, re-run **forage**.
 4. **Run it once.** Actions, **forage**, Run workflow. It takes a few minutes. Your portal is then at `https://<your-username>.github.io/<this-repo>/`.
 5. **Optional: a label.** Issues, Labels, New label: `gitforage-feedback`. Feedback issues get it automatically once it exists. The workflow finds them by title even without it.
 

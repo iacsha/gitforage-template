@@ -124,6 +124,33 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # A repo made from the template has no Pages site until you enable one, and the
+      # deploy API answers 404 until then. Treat exactly that 404 as "not enabled yet":
+      # skip the deploy with a notice instead of a red run. Any other answer (including
+      # an API error) falls through to the deploy, so a real failure still fails.
+      - name: Check that GitHub Pages is enabled
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          if err="$(gh api "repos/$REPO/pages" --silent 2>&1)"; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          elif printf '%s' "$err" | grep -q 'HTTP 404'; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=GitHub Pages is not enabled::Skipping the deploy. Enable it in Settings > Pages > Build and deployment > Source: GitHub Actions, then re-run this workflow."
+            {
+              echo "### Deploy skipped: GitHub Pages is not enabled"
+              echo
+              echo "Open **Settings > Pages**, set **Build and deployment > Source** to **GitHub Actions**, then re-run this workflow (Actions > forage > Run workflow)."
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::Could not check the Pages status; attempting the deploy anyway."
+            printf '%s\n' "$err"
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Deploy to GitHub Pages
         id: deployment
+        if: steps.pages.outputs.enabled == 'true'
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
