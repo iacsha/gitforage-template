@@ -1,0 +1,915 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "mode": "discover",
+  "generated_at": "2026-12-13T21:55:55.781Z",
+  "items": [
+    {
+      "full_name": "usememos/memos",
+      "url": "https://github.com/usememos/memos",
+      "score": 22.4,
+      "stars": 65075,
+      "language": "Go",
+      "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 6,
+          "text": "2 of your topics (docker, self-hosted)"
+        },
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+158 stars in 7d (~653 a month)"
+        },
+        {
+          "rule": "stars",
+          "points": 3.9,
+          "text": "65075 stars, top 35% in docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 26.12.0-rc.1 11d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "docker",
+        "foss",
+        "go",
+        "markdown",
+        "memo",
+        "microblog",
+        "note-taking",
+        "notes",
+        "open-source",
+        "own-your-data",
+        "react",
+        "self-hosted",
+        "sqlite",
+        "timeline"
+      ],
+      "via_topics": [
+        "self-hosted",
+        "docker"
+      ],
+      "created_at": "2021-12-08T15:30:18Z",
+      "pushed_at": "2026-12-13T15:07:23Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "score": 18.3,
+      "stars": 48171,
+      "language": "TypeScript",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+287 stars in 7d (~1187 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "stars",
+          "points": 2.8,
+          "text": "48171 stars, top 53% in self-hosted"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.8.9 26d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "artificial-intelligence",
+        "claude",
+        "deepseek",
+        "gemini",
+        "generative-ai",
+        "librechat",
+        "llm",
+        "llm-ui",
+        "mcp",
+        "mcp-client",
+        "multi-agent",
+        "ollama",
+        "openai",
+        "rag",
+        "self-hosted",
+        "skills"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2023-02-12T01:06:52Z",
+      "pushed_at": "2026-12-13T21:33:08Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "score": 17.4,
+      "stars": 11324,
+      "language": "Python",
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 6.9,
+          "text": "~13066 stars a month (new, 26d ago, top 9% in cli)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.1.5 3d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2026-11-17T09:07:41Z",
+      "pushed_at": "2026-12-13T02:04:09Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "janhq/jan",
+      "url": "https://github.com/janhq/jan",
+      "score": 16.8,
+      "stars": 46650,
+      "language": "Rust",
+      "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+165 stars in 7d (~682 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "stars",
+          "points": 2.3,
+          "text": "46650 stars, top 63% in self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 2,
+          "text": "pushed 20d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.8.8 46d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        }
+      ],
+      "topics": [
+        "chatgpt",
+        "gpt",
+        "llamacpp",
+        "llm",
+        "localai",
+        "open-source",
+        "self-hosted",
+        "tauri"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2023-08-17T02:17:10Z",
+      "pushed_at": "2026-11-23T07:01:13Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "davila7/claude-code-templates",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "score": 16.8,
+      "stars": 34991,
+      "language": "Python",
+      "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+145 stars in 7d (~600 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v1.29.7 2 months ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "stars",
+          "points": 1.3,
+          "text": "34991 stars, top 80% in cli"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        }
+      ],
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "anthropic-claude",
+        "claude",
+        "claude-code",
+        "claude-code-plugins",
+        "cli",
+        "mcp",
+        "registry"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2025-07-04T01:26:26Z",
+      "pushed_at": "2026-12-13T20:07:04Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "langfuse/langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "score": 16.3,
+      "stars": 38550,
+      "language": "TypeScript",
+      "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+273 stars in 7d (~1129 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v4.98.0 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "a license licensed"
+        },
+        {
+          "rule": "stars",
+          "points": 0.8,
+          "text": "38550 stars, top 88% in self-hosted"
+        }
+      ],
+      "topics": [
+        "ai-gateway",
+        "analytics",
+        "evaluation",
+        "gateway",
+        "langchain",
+        "large-language-models",
+        "llama-index",
+        "llm",
+        "llm-evaluation",
+        "llm-gateway",
+        "llm-observability",
+        "llmops",
+        "monitoring",
+        "observability",
+        "open-source",
+        "openai",
+        "playground",
+        "prompt-engineering",
+        "prompt-management",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2023-05-18T17:47:09Z",
+      "pushed_at": "2026-12-13T06:09:02Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "zeroclaw-labs/zeroclaw",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "score": 16.3,
+      "stars": 33763,
+      "language": "Rust",
+      "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "star_velocity",
+          "points": 5.8,
+          "text": "~3343 stars a month (new, 10 months ago, top 23% in self-hosted)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.9.1 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "agentic",
+        "ai",
+        "ai-assistant",
+        "hermes-agent",
+        "infra",
+        "llm",
+        "ml",
+        "openclaw",
+        "os",
+        "rust",
+        "self-hosted",
+        "zeroclaw"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-02-13T08:56:04Z",
+      "pushed_at": "2026-12-13T20:19:40Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "dgtlmoon/changedetection.io",
+      "url": "https://github.com/dgtlmoon/changedetection.io",
+      "score": 16,
+      "stars": 36384,
+      "language": "Python",
+      "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+132 stars in 7d (~546 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released 0.71.3 2d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "stars",
+          "points": 0.5,
+          "text": "36384 stars, top 93% in self-hosted"
+        }
+      ],
+      "topics": [
+        "back-in-stock",
+        "change-alert",
+        "change-detection",
+        "change-monitoring",
+        "monitoring",
+        "notifications",
+        "restock-monitor",
+        "rss",
+        "self-hosted",
+        "url-monitor",
+        "web-scraping",
+        "website-change-detection",
+        "website-change-detector",
+        "website-change-monitor",
+        "website-change-notification",
+        "website-change-tracker",
+        "website-defacement-monitoring",
+        "website-monitor",
+        "website-monitoring",
+        "website-watcher"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2021-01-27T16:03:30Z",
+      "pushed_at": "2026-12-13T13:08:12Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "QwenLM/qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "score": 15.8,
+      "stars": 31354,
+      "language": "TypeScript",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+202 stars in 7d (~835 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v0.30.0 today"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "Apache-2.0 licensed"
+        },
+        {
+          "rule": "stars",
+          "points": 0.3,
+          "text": "31354 stars, top 96% in cli"
+        }
+      ],
+      "topics": [
+        "agentic",
+        "ai",
+        "ai-agent",
+        "ai-coding",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "qwen",
+        "terminal",
+        "typescript"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2025-06-26T01:37:46Z",
+      "pushed_at": "2026-12-13T21:54:21Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "score": 15.7,
+      "stars": 36149,
+      "language": "Go",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+889 stars in 14d (~1870 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 5d ago"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v2.3.0 5d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "stars",
+          "points": 0.2,
+          "text": "36149 stars, top 98% in self-hosted"
+        }
+      ],
+      "topics": [
+        "ai-agents",
+        "ai-security-tool",
+        "anthropic",
+        "autonomous-agents",
+        "golang",
+        "gpt",
+        "graphql",
+        "multi-agent-system",
+        "offensive-security",
+        "open-source",
+        "openai",
+        "penetration-testing",
+        "penetration-testing-tools",
+        "react",
+        "security-automation",
+        "security-testing",
+        "security-tools",
+        "self-hosted"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2025-01-06T22:22:48Z",
+      "pushed_at": "2026-12-08T04:02:16Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "score": 15.3,
+      "stars": 31775,
+      "language": "Go",
+      "description": "Find secrets with Gitleaks 🔑",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+181 stars in 7d (~749 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic cli"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 4d ago"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "MIT licensed"
+        },
+        {
+          "rule": "release",
+          "points": 1,
+          "text": "released v8.30.1 9 months ago"
+        },
+        {
+          "rule": "stars",
+          "points": 0.8,
+          "text": "31775 stars, top 88% in cli"
+        }
+      ],
+      "topics": [
+        "ai-powered",
+        "ci-cd",
+        "cicd",
+        "cli",
+        "data-loss-prevention",
+        "devsecops",
+        "dlp",
+        "git",
+        "gitleaks",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "llm",
+        "llm-inference",
+        "llm-training",
+        "nhi",
+        "open-source",
+        "secret",
+        "security",
+        "security-tools"
+      ],
+      "via_topics": [
+        "cli"
+      ],
+      "created_at": "2018-01-27T18:19:31Z",
+      "pushed_at": "2026-12-09T04:11:55Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "DataTalksClub/data-engineering-zoomcamp",
+      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "score": 14.6,
+      "stars": 47413,
+      "language": "Jupyter Notebook",
+      "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
+      "sources": [
+        "rising"
+      ],
+      "reasons": [
+        {
+          "rule": "star_growth",
+          "points": 5,
+          "text": "+123 stars in 7d (~509 a month)"
+        },
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic docker"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed 2d ago"
+        },
+        {
+          "rule": "stars",
+          "points": 2.1,
+          "text": "47413 stars, top 66% in docker"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        }
+      ],
+      "topics": [
+        "course",
+        "data-engineering",
+        "dbt",
+        "docker",
+        "free",
+        "kafka",
+        "kestra",
+        "spark"
+      ],
+      "via_topics": [
+        "docker"
+      ],
+      "created_at": "2021-10-21T09:32:50Z",
+      "pushed_at": "2026-12-11T11:49:59Z",
+      "lang": "en",
+      "health": null
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "score": 12.2,
+      "stars": 8503,
+      "language": "TypeScript",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "sources": [
+        "search"
+      ],
+      "reasons": [
+        {
+          "rule": "topic_match",
+          "points": 3,
+          "text": "your topic self-hosted"
+        },
+        {
+          "rule": "recent_push",
+          "points": 3,
+          "text": "pushed today"
+        },
+        {
+          "rule": "release",
+          "points": 2,
+          "text": "released v3.1.6 5d ago"
+        },
+        {
+          "rule": "star_velocity",
+          "points": 1.7,
+          "text": "~966 stars a month (new, 9 months ago, top 78% in self-hosted)"
+        },
+        {
+          "rule": "readme",
+          "points": 1.5,
+          "text": "docs: README, description, homepage"
+        },
+        {
+          "rule": "license",
+          "points": 1,
+          "text": "AGPL-3.0 licensed"
+        }
+      ],
+      "topics": [
+        "agent",
+        "ai-chat",
+        "ai-studio",
+        "all-in-one",
+        "coding-agent",
+        "desktop-app",
+        "flux",
+        "image-generation",
+        "linux",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "stable-diffusion",
+        "uncensored",
+        "uncensored-ai",
+        "video-generation",
+        "windows"
+      ],
+      "via_topics": [
+        "self-hosted"
+      ],
+      "created_at": "2026-03-24T21:52:47Z",
+      "pushed_at": "2026-12-13T19:17:00Z",
+      "lang": "en",
+      "health": null
+    }
+  ]
+}

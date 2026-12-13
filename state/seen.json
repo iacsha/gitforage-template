@@ -113,9 +113,21 @@
       "first_seen": "2026-11-29T15:42:46.631Z",
       "score": 19.9
     },
+    "datatalksclub/data-engineering-zoomcamp": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 14.6
+    },
+    "davila7/claude-code-templates": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 16.8
+    },
     "deeplethe/utopia": {
       "first_seen": "2026-11-22T14:43:56.131Z",
       "score": 10.2
+    },
+    "dgtlmoon/changedetection.io": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 16
     },
     "different-ai/openwork": {
       "first_seen": "2026-12-06T15:49:34.499Z",
@@ -160,6 +172,10 @@
     "giancarloerra/socraticode": {
       "first_seen": "2026-12-06T15:49:34.499Z",
       "score": 18.8
+    },
+    "gitleaks/gitleaks": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 15.3
     },
     "gitroomhq/postiz-app": {
       "first_seen": "2026-12-06T15:48:49.625Z",
@@ -213,6 +229,10 @@
       "first_seen": "2026-11-29T15:43:34.686Z",
       "score": 8.8
     },
+    "janhq/jan": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 16.8
+    },
     "jarrodwatts/claude-hud": {
       "first_seen": "2026-11-29T15:43:34.686Z",
       "score": 8.7
@@ -233,9 +253,17 @@
       "first_seen": "2026-11-22T14:43:12.804Z",
       "score": 13.4
     },
+    "langfuse/langfuse": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 16.3
+    },
     "libracoder/kiri": {
       "first_seen": "2026-11-22T14:43:12.804Z",
       "score": 17.9
+    },
+    "librechat-ai/librechat": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 18.3
     },
     "lightningpixel/modly": {
       "first_seen": "2026-12-06T15:49:34.499Z",
@@ -268,6 +296,10 @@
     "mdiri-ai/soduwork": {
       "first_seen": "2026-11-22T14:43:12.804Z",
       "score": 17.7
+    },
+    "microsoft/freehand": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 17.4
     },
     "milind-soni/openmausbot": {
       "first_seen": "2026-11-22T14:43:12.804Z",
@@ -357,9 +389,17 @@
       "first_seen": "2026-11-22T14:43:12.804Z",
       "score": 18.3
     },
+    "purpledoubled/locally-uncensored": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 12.2
+    },
     "quantumnous/new-api": {
       "first_seen": "2026-11-29T15:42:46.631Z",
       "score": 15.3
+    },
+    "qwenlm/qwen-code": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 15.8
     },
     "raphire/win11debloat": {
       "first_seen": "2026-12-06T15:48:49.625Z",
@@ -469,9 +509,17 @@
       "first_seen": "2026-11-29T15:42:46.631Z",
       "score": 19.8
     },
+    "usememos/memos": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 22.4
+    },
     "vercel-labs/agent-desktop": {
       "first_seen": "2026-11-29T15:43:34.686Z",
       "score": 17
+    },
+    "vxcontrol/pentagi": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 15.7
     },
     "xerj-org/xerj": {
       "first_seen": "2026-11-22T14:43:56.131Z",
@@ -484,6 +532,10 @@
     "yt-dlp/yt-dlp": {
       "first_seen": "2026-11-29T15:42:46.631Z",
       "score": 21
+    },
+    "zeroclaw-labs/zeroclaw": {
+      "first_seen": "2026-12-13T21:55:55.780Z",
+      "score": 16.3
     }
   }
 }
