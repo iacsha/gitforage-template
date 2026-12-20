@@ -5,6 +5,10 @@
       "first_seen": "2026-12-06T15:49:34.499Z",
       "score": 17.4
     },
+    "51bodila/all-uncensored-ai": {
+      "first_seen": "2026-12-20T12:36:16.954Z",
+      "score": 18.7
+    },
     "aden-hive/hive": {
       "first_seen": "2026-12-06T15:49:34.499Z",
       "score": 15.7
@@ -133,6 +137,10 @@
       "first_seen": "2026-12-06T15:49:34.499Z",
       "score": 13.1
     },
+    "docker/compose": {
+      "first_seen": "2026-12-20T12:36:16.954Z",
+      "score": 16.6
+    },
     "dokploy/dokploy": {
       "first_seen": "2026-11-29T15:42:46.631Z",
       "score": 19.9
@@ -140,6 +148,10 @@
     "duartesantos8/opengym": {
       "first_seen": "2026-11-22T14:43:12.804Z",
       "score": 19.8
+    },
+    "ebony-vinyl/dsh-our-free-model": {
+      "first_seen": "2026-12-20T12:36:16.954Z",
+      "score": 17.4
     },
     "ekkolearnai/ekko-studio": {
       "first_seen": "2026-11-29T15:43:34.686Z",
@@ -152,6 +164,10 @@
     "erkamyaman/rust-anything": {
       "first_seen": "2026-11-29T15:43:34.686Z",
       "score": 21.3
+    },
+    "ersinkoc/phonebox": {
+      "first_seen": "2026-12-20T12:36:16.954Z",
+      "score": 17.3
     },
     "finsys/dockhand": {
       "first_seen": "2026-11-29T15:43:34.686Z",
@@ -256,6 +272,10 @@
     "langfuse/langfuse": {
       "first_seen": "2026-12-13T21:55:55.780Z",
       "score": 16.3
+    },
+    "lewisorton/tailremote": {
+      "first_seen": "2026-12-20T12:36:16.954Z",
+      "score": 9.5
     },
     "libracoder/kiri": {
       "first_seen": "2026-11-22T14:43:12.804Z",
