@@ -29,6 +29,14 @@
       "first_seen": "2026-12-06T15:48:49.625Z",
       "score": 13.3
     },
+    "albert-weasker/niubigeo": {
+      "first_seen": "2026-12-27T13:36:45.592Z",
+      "score": 13
+    },
+    "anomalyco/blood": {
+      "first_seen": "2026-12-27T13:36:45.592Z",
+      "score": 17.6
+    },
     "appwrite/appwrite": {
       "first_seen": "2026-12-06T15:48:49.625Z",
       "score": 21.8
@@ -177,6 +185,10 @@
       "first_seen": "2026-11-22T14:43:56.131Z",
       "score": 18.9
     },
+    "gary23w/f-ck_data_brokers": {
+      "first_seen": "2026-12-27T13:36:45.592Z",
+      "score": 14.7
+    },
     "genspark-ai/genoffice": {
       "first_seen": "2026-11-29T15:43:34.686Z",
       "score": 17.3
@@ -312,6 +324,10 @@
     "manaflow-ai/cmux": {
       "first_seen": "2026-11-29T15:43:34.686Z",
       "score": 8.9
+    },
+    "mastodon/mastodon": {
+      "first_seen": "2026-12-27T13:36:45.592Z",
+      "score": 18
     },
     "mdiri-ai/soduwork": {
       "first_seen": "2026-11-22T14:43:12.804Z",
@@ -492,6 +508,14 @@
     "t8y2/dbx": {
       "first_seen": "2026-11-22T14:43:12.804Z",
       "score": 19.6
+    },
+    "t8y2/motty": {
+      "first_seen": "2026-12-27T13:36:45.592Z",
+      "score": 18.5
+    },
+    "tencentcloud/octop": {
+      "first_seen": "2026-12-27T13:36:45.592Z",
+      "score": 18.3
     },
     "tianma-if/edgeever": {
       "first_seen": "2026-11-22T14:43:56.131Z",
